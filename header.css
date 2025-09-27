@@ -1,0 +1,442 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  header {
+    position: fixed;
+    top: 0;
+    display: flex;
+    justify-content: space-between;
+    width: 100vw;
+    height: 100px;
+    align-items: center;
+    font-size: 16px;
+    z-index: 1000;
+    background-color: black;
+  }
+  
+  .header-kiri {
+    padding-left: 30px;
+    display: flex;
+    gap: 2vw;
+    align-items: center;
+  }
+  
+  .header-kiri img {
+    width: 63px;
+    height: 76px;
+  }
+  
+  .header-kiri a {
+    color: white;
+    font-size: 32px;
+    font-weight: 700;
+    text-decoration: none;
+  }
+  
+  .header-kanan {
+    padding-right: 30px;
+    align-items: center;
+  }
+  
+  .install-box {
+    height: 50px;
+    width: 12vw;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    background-color: red;
+    color: white;
+    border-radius: 20px;
+  }
+  
+  .part-1 {
+    position: relative;
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    background-image: url("asset/home bg 1.png");
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .play-for-free {
+    margin-top: 45vh;
+    background-color: rgba(255, 0, 0, 0.5);
+    height: 90px;
+    width: 300px;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    border-radius: 10px;
+    color: white;
+  }
+  
+  .part-3 {
+    height: 80vh;
+    background-size: cover;
+    background-position: center;
+    background-image: url("asset/home bg 3.png");
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 10rem;
+    text-align: center;
+    align-items: center;
+  }
+  
+  .get-asphalt-update {
+    margin-top: 100px;
+    font-weight: 800;
+    font-size: 64px;
+  }
+  
+  .part-3 a {
+    margin-top: 70px;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    font-size: 2rem;
+    color: white;
+    border-radius: 10px;
+  }
+  
+  .follow-us {
+    font-size: 40px;
+    font-weight: 800;
+    margin-top: 150px;
+    margin-bottom: 10px;
+  }
+  
+  .sosmed {
+    margin: 10px 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+  }
+  
+  .sosmed img {
+    width: 70px;
+  }
+  
+  .trademark {
+    width: 60%;
+    height: 75px;
+    font-weight: 800;
+    font-size: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .info-top {
+    background-color: #211f46f2;
+    height: 285px;
+    display: flex;
+  }
+  
+  .info-top h1 {
+    color: white;
+    font-weight: 700;
+    font-size: 64px;
+    margin-top: 180px;
+    margin-left: 95px;
+  }
+  
+  .tier-list {
+    background-color: #fff4ec;
+    display: flex;
+    flex-direction: column;
+    padding: 100px;
+  }
+  
+  .tierlist h1 {
+    font-size: 24px;
+    font-weight: 700;
+  }
+  
+  .tier {
+    margin-top: 30px;
+    margin-bottom: 30px;
+  }
+  
+  .car-container {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    flex-wrap: wrap;
+  }
+  
+  .car-box {
+    width: 360px;
+    height: 285px;
+  }
+  
+  .car-box img {
+    width: 360px;
+    height: 220px;
+  }
+  
+  .news {
+    background-color: #fff4ec;
+    padding: 80px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .news-container {
+    width: 380px;
+    height: 400px;
+  }
+  
+  .news img {
+    width: 380px;
+    height: 195px;
+  }
+  
+  .news h1 {
+    font-weight: 700;
+    font-size: 24px;
+    margin: 0;
+  }
+  
+  .news h3 {
+    font-weight: 300;
+    font-size: 16px;
+    margin: 0;
+  }
+  
+  .news p {
+    display: flex;
+    justify-content: flex-end;
+    color: #ff0000;
+    font-weight: 700;
+    font-size: 12px;
+    margin: 0;
+  }
+  
+  .news-main-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 80px;
+    margin-bottom: 90px;
+  }
+  
+  .news-title-container {
+    width: 380px;
+    height: 64px;
+  }
+  
+  .show-more {
+    height: 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+  }
+  
+  .show-more-line {
+    width: 85vw;
+    height: 4px;
+    border-radius: 5px;
+    background-color: black;
+  }
+  
+  .show-more p {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 700;
+    color: black;
+  }
+  
+  .esport-event {
+    background-image: url("asset/esport\ event.png");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100vh;
+    padding: 70px 20px;
+  }
+  
+  .esport-container {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    height: 500px;
+    flex-wrap: wrap;
+  }
+  
+  .date-money {
+    display: flex;
+  }
+  
+  .esport-event h1 {
+    color: #cf3b3b;
+    font-weight: 700;
+    font-size: 130px;
+    font-style: italic;
+    margin: 0;
+    margin-bottom: 40px;
+  }
+  
+  .esport-event h2 {
+    width: 400px;
+    height: 64px;
+    font-weight: 700;
+    font-size: 24px;
+    margin: 15px 0;
+  }
+  
+  .esport-event h3 {
+    font-weight: 700;
+    font-size: 20px;
+    margin: 0;
+  }
+  
+  .esport-event h4 {
+    color: #ff3a3a;
+    font-weight: 700;
+    font-size: 24px;
+    margin: 15px 0;
+  }
+  
+  .money-box {
+    background-color: #ffffff;
+    width: 200px;
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .date-money {
+    margin: 30px 0;
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  .esport-box {
+    padding: 15px;
+    background-color: rgba(255, 255, 255, 0.8);
+    width: 400px;
+    height: 700px;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .esport-box img {
+    width: 400px;
+    height: 420px;
+  }
+  
+  .subscription {
+    background-image: url("asset/subsctiption.jpeg");
+    background-repeat: no-repeat;
+    background-position: 0 100px;
+    background-size: 100%;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+  }
+  
+  .back {
+    font-size: 50px;
+    border-radius: 50%;
+    cursor: pointer;
+    width: 80px;
+    height: 80px;
+  }
+  
+  .form-box {
+    display: flex;
+    flex-direction: column;
+    margin: 30px 0;
+  }
+  
+  .form-box label {
+    color: white;
+    font-weight: 900;
+    font-size: 20px;
+  }
+  
+  .text-input {
+    background-color: rgba(102, 102, 102, 0.4);
+    height: 40px;
+    width: 600px;
+    border-radius: 20px;
+  }
+  
+  .date-input {
+    width: 600px;
+    height: 40px;
+    background-color: rgba(102, 102, 102, 0.4);
+    border-radius: 20px;
+  }
+  
+  #myform {
+    margin-top: 5rem;
+    position: relative;
+    left: 25%;
+    background-color: rgba(0, 0, 0, 0.91);
+    width: 600px;
+    height: 850px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 30px;
+    border-radius: 10px;
+  }
+  
+  .checks {
+    width: 40%;
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  .gender-container {
+    display: flex;
+    width: 500px;
+  }
+  
+  .gender {
+    margin-right: 40px;
+  }
+  
+  .terms {
+    display: flex;
+  }
+  
+  .tick {
+    width: 50px;
+    height: 50px;
+    border: 0;
+    background-color: #eee;
+  }
+  
+  .i-aggree {
+    font-size: 17px;
+    margin-left: 30px;
+    color: white;
+  }
+  
+  #submit {
+    color: white;
+    font-size: 32px;
+    font-weight: 900;
+    background-color: rgba(160, 45, 45, 0.4);
+    width: 600px;
+    height: 100px;
+    border-radius: 20px;
+  }
+  

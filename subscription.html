@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Subscription</title>
+    <link rel="stylesheet" href="header.css" />
+  </head>
+
+  <body>
+    <header>
+      <div class="header-kiri">
+        <img src="asset/asphalt logo.png" alt="" />
+        <a href="home.html">Home</a>
+        <a href="info.html">Info Game</a>
+        <a href="news.html">News</a>
+        <a href="esport.html">Esport</a>
+        <a href="subscription.html">Subscription</a>
+      </div>
+      <div class="header-kanan">
+        <div class="install-box">
+          <h1>Install</h1>
+        </div>
+      </div>
+    </header>
+    <section class="subscription">
+      <!-- <button class="back" id="back">&#10094;</button> -->
+      <div background-subscription></div>
+      <div id="myform">
+        <form action="">
+          <div class="form-box">
+            <label for="name">Name :</label>
+            <input type="text" name="name" id="name" class="text-input" />
+          </div>
+          <div class="form-box">
+            <label for="email">Email :</label>
+            <input type="text" name="email" id="email" class="text-input" />
+          </div>
+          <div class="form-box">
+            <label for="phone">No.Handphone :</label>
+            <input type="text" name="phone" id="phone" class="text-input" />
+          </div>
+          <div class="form-box">
+            <label for="dob">Date of Birth :</label>
+            <input type="date" name="dob" id="dob" class="date-input" />
+          </div>
+          <div class="form-box">
+            <div class="gender-container">
+              <label for="gender" class="gender">Gender :</label>
+
+              <div class="checks">
+                <input
+                  type="radio"
+                  name="gender"
+                  id="male"
+                  class="radio-input"
+                />
+                <label for="male">Male</label>
+
+                <input
+                  type="radio"
+                  name="gender"
+                  id="female"
+                  class="radio-input"
+                />
+                <label for="female">Female</label>
+              </div>
+            </div>
+          </div>
+
+          <div class="terms">
+            <input type="checkbox" class="tick" id="tick" />
+            <label for="" class="i-aggree"
+              >I agree to the Terms of Service and I have read and acknowledge
+              the Privacy Notice</label
+            >
+          </div>
+          <input type="submit" value="Accept" id="submit" />
+        </form>
+      </div>
+    </section>
+    <footer></footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
